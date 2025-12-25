@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #eef2f6;
+    color: #1f2937;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+
+.report-header,
+.report-content,
+.report-footer {
+    max-width: 920px;
+    margin: 0 auto 25px;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 30px 35px;
+}
+
+.report-header,
+.report-content,
+.report-footer {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+
+.divider {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 30px 0;
+}
+
+
+.report-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.report-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.report-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.student-name {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.test-date {
+    font-size: 0.95rem;
+    color: #6b7280;
+}
+
+
+.score-summary {
+    margin-top: 10px;
+}
+
+.overall-score {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.score-max {
+    font-size: 0.95rem;
+    color: #6b7280;
+}
+
+
+.score-breakdown {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.score-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 18px;
+    background: #ffffff;
+}
+
+.score-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.score-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #059669; 
+}
+
+
+.chart-section {
+    margin-top: 5px;
+}
+
+.chart-container {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+
+.feedback-section {
+    margin-top: 10px;
+}
+
+.feedback-item {
+    margin-bottom: 25px;
+}
+
+.feedback-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.feedback-text {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #0284c7;
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #374151;
+}
+
+
+.report-footer {
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .report-header,
+    .report-content,
+    .report-footer {
+        padding: 25px 20px;
+    }
+
+    .report-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .overall-score {
+        font-size: 1.4rem;
+    }
+}
+
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .report-header,
+    .report-content,
+    .report-footer {
+        box-shadow: none;
+        border: none;
+    }
+}

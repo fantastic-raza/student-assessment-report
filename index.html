@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Speaking Assessment Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="report-header">
+        <h1 class="report-title">Student Speaking Assessment Report</h1>
+        <div class="report-meta">
+            <h2 class="student-name" id="student-name">Student Name</h2>
+            <p class="test-date">
+                Date: <span id="test-date"></span>
+            </p>
+        </div>
+    </header>
+
+    <hr class="divider">
+
+   
+    <main class="report-content">
+
+        
+        <section class="score-summary">
+            <h2 class="overall-score">
+                Overall Score:
+                <span id="student-overall-score"></span>
+                <span class="score-max">/9</span>
+            </h2>
+
+            <div class="score-breakdown">
+                <div class="score-item">
+                    <span class="score-label">Speaking</span>
+                    <span class="score-value" id="student-speaking-score"></span>/9
+                </div>
+
+                <div class="score-item">
+                    <span class="score-label">Fluency</span>
+                    <span class="score-value" id="student-fluency-score"></span>/9
+                </div>
+
+                <div class="score-item">
+                    <span class="score-label">Vocabulary</span>
+                    <span class="score-value" id="student-vocabulary-score"></span>/9
+                </div>
+
+                <div class="score-item">
+                    <span class="score-label">Grammar</span>
+                    <span class="score-value" id="student-grammar-score"></span>/9
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+       
+        <section class="chart-section">
+            <h3 class="section-title">Performance Overview</h3>
+            <div class="chart-container">
+                <canvas id="student-overall-score-chart"></canvas>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        
+        <section class="feedback-section">
+            <h2 class="section-title">Descriptive Feedback</h2>
+
+            <div class="feedback-item">
+                <h3 class="feedback-title">Overall</h3>
+                <p class="feedback-text" id="student-overall-feedback"></p>
+            </div>
+
+            <div class="feedback-item">
+                <h3 class="feedback-title">Pronunciation</h3>
+                <p class="feedback-text" id="student-pronunciation-feedback"></p>
+            </div>
+
+            <div class="feedback-item">
+                <h3 class="feedback-title">Fluency</h3>
+                <p class="feedback-text" id="student-fluency-feedback"></p>
+            </div>
+
+            <div class="feedback-item">
+                <h3 class="feedback-title">Vocabulary</h3>
+                <p class="feedback-text" id="student-vocabulary-feedback"></p>
+            </div>
+
+            <div class="feedback-item">
+                <h3 class="feedback-title">Grammar</h3>
+                <p class="feedback-text" id="student-grammar-feedback"></p>
+            </div>
+        </section>
+
+    </main>
+
+   
+    <footer class="report-footer">
+        <p class="footer-text">
+            This report is generated automatically based on the speaking assessment evaluation.
+        </p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
